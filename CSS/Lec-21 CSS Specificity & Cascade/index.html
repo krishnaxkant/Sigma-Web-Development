@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cascading Property....</title>
+    <style>
+        /* specificity of this selector is 1 */
+        h1{
+            color: aqua;
+        }
+        /* specificity of this selector is 10 */
+        .yellow{
+            color: yellow !important;
+        }
+        /* specificity of this selector is 10 */
+        .cred{
+            color: red;
+        }
+        /* specificity of this selector is 10 */
+        .cpurple{
+            color: purple;
+        }
+        /* This is attribute selector and specificity of this selector is 10 */
+        [data-x=a]{
+            color: maroon;
+        }
+        /* specificity of this selector is 100 */
+        #h{
+            color: rgb(4, 251, 37);
+        }
+
+        /* specificity of this is 1+10=11 */
+        h1.cred{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="yellow cred cpurple" data-x="a" id="h" style="color: blue; ">CSS Specificity</h1>
+</body>
+</html>
