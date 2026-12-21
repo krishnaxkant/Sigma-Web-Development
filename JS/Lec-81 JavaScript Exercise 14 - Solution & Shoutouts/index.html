@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacker's Terminal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at center, #063b16 0%, #001506 45%, #000800 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Courier New', monospace;
+            overflow: hidden;
+        }
+
+        .container {
+            background: rgba(0, 8, 2, 0.96);
+            color: #00ff41;
+            padding: 2rem;
+            border: 2px solid #00ff41;
+            border-radius: 12px;
+
+            width: min(90%, 750px);
+            min-height: 350px;
+            height: auto;
+
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            flex-direction: column;
+            gap: 18px;
+
+            box-shadow:
+                0 0 10px #00ff41,
+                0 0 30px rgba(0, 255, 65, 0.4),
+                inset 0 0 25px rgba(0, 255, 65, 0.08);
+
+            animation: terminalGlow 2s infinite alternate;
+        }
+
+        .container div {
+            font-size: clamp(12px, 2vw, 18px);
+            line-height: 1.6;
+            text-shadow: 0 0 8px #00ff41;
+            animation: appear 0.4s ease;
+        }
+
+        .container div::before {
+            content: ">>> ";
+            color: #00ff41;
+            font-weight: bold;
+        }
+
+        @keyframes terminalGlow {
+            from {
+                box-shadow: 0 0 10px #00ff41,
+                    0 0 20px rgba(0, 255, 65, 0.2);
+            }
+
+            to {
+                box-shadow: 0 0 15px #00ff41,
+                    0 0 40px rgba(0, 255, 65, 0.5);
+            }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Create a hacking simulator which has green background and it shows these messages with random delay of 1 to 7 seconds 
+    
+    Initializing Hacking...
+    Reading your Files...
+    Password files Detected...
+    Sending all passwords and personal files to server...
+    Cleaning up...
+
+    The three dots must blink so that it looks like a real terminal
+    -->
+    <div class="container">
+    </div>
+</body>
+
+</html>
+<!-- <script>
+    let container = document.querySelector(".container")
+    const messages = ["Initializing Hacking", "Initialized Hacking now reading your data", "Reading your Files", "Password files Detected", "Sending all passwords and personal files to server", "Cleaning up"]
+
+    const randomDelay = () => {
+        return new Promise((resolve, reject) => {
+            timeOut = 1 + 8 * Math.random()
+            setTimeout(() => {
+                resolve()
+            }, timeOut * 1000)
+        })
+    }
+
+    const addItem = async (items) => {
+        await randomDelay()
+        let div = document.createElement("div")
+        div.innerHTML = items;
+        container.append(div)
+    }
+
+    async function main() {
+        let t = setInterval(() => {
+            let last = document.body.getElementsByTagName("div");
+            last = last[last.length - 1]
+            if (last.innerHTML.endsWith("...")) {
+                last.innerHTML = last.innerHTML.slice(0, last.innerHTML.length - 3)
+            }
+            else {
+                last.innerHTML = last.innerHTML + "."
+            }
+
+        }, 200);
+
+        for (let item of messages) {
+            await addItem(item)
+        }
+
+        await randomDelay()
+        // clearInterval(t)
+    }
+
+    main()
+</script> -->
+
+<script>
+
+    let container = document.querySelector(".container");
+
+    const messages = [
+        "Initializing Hacking",
+        "Initialized Hacking now reading your data",
+        "Reading your Files",
+        "Password files Detected",
+        "Sending all passwords and personal files to server",
+        "Cleaning up"
+    ];
+
+    const randomDelay = () => {
+        return new Promise((resolve) => {
+            let timeOut = 1 + 6 * Math.random();
+            setTimeout(resolve, timeOut * 1000);
+        });
+    };
+
+    // Currently active message
+    let activeMessage = null;
+    let dotCount = 0;
+
+    // Blinking effect
+    let t = setInterval(() => {
+        if (activeMessage !== null) {
+            dotCount = (dotCount + 1) % 4;
+
+            activeMessage.innerText =
+                activeMessage.dataset.message + ".".repeat(dotCount);
+        }
+    }, 100);
+
+
+    const addItem = async (item) => {
+
+        await randomDelay();
+
+        // Remove dots from the previous message
+        if (activeMessage !== null) {
+            activeMessage.innerText = activeMessage.dataset.message;
+        }
+
+        // Create a new message
+        let div = document.createElement("div");
+
+        div.innerText = item;
+        div.dataset.message = item;
+
+        container.append(div);
+
+        // Make the new message active
+        activeMessage = div;
+        dotCount = 0;
+    };
+
+
+    async function main() {
+
+        for (let item of messages) {
+            await addItem(item);
+        }
+
+        // Execution completed: remove final blinking dots
+        clearInterval(t);
+
+        if (activeMessage !== null) {
+            activeMessage.innerText = activeMessage.dataset.message;
+        }
+    }
+
+    main();
+
+</script>
