@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bounce Animation</title>
+    <style>
+        .container{
+            background-color: black;
+            height: 400px;
+            width: 800px;
+            position: absolute;
+        }
+        .box{
+            background-color: rgb(239, 208, 208);
+            height: 50px;
+            width: 50px;
+            position: absolute;
+            top: 350px;
+            border-radius: 100px;
+            animation: bounce 10s linear 1 forwards;
+        }
+        /* @keyframes x-dir {
+            0%{
+                transform: translateX(0px);
+            }
+            25%{
+                transform: translateX(200px);
+                background-color: red;
+            }
+            50%{
+                transform: translateX(400px);
+                background-color: aqua;
+            }
+            75%{
+                transform: translateX(600px);
+                background-color: blue;
+            }
+            100%{
+                transform: translateX(750px);
+                background-color: violet;
+            }
+        } */
+
+        @keyframes bounce {
+            0%{
+                transform: translate(0px, 0px);
+            }
+            1%{
+                transform: translate(7px, -25px);
+            }
+            2%{
+                transform: translate(14px, -50px);
+            }
+            3%{
+                transform: translate(21px, -75px);
+            }
+            4%{
+                transform: translate(28px, -100px);
+            }
+            5%{
+                transform: translate(35px, -125px);
+            }
+            6%{
+                transform: translate(42px, -150px);
+            }
+            7%{
+                transform: translate(49px, -175px);
+            }
+            8%{
+                transform: translate(56px, -200px);
+            }
+            9%{
+                transform: translate(63px, -225px);
+            }
+            
+            10%{
+                transform: translate(75px, -250px);
+            }
+
+            11%{
+                transform: translate(82px, -225px);
+            }
+            12%{
+                transform: translate(89px, -200px);
+            }
+            13%{
+                transform: translate(96px, -175px);
+            }
+            14%{
+                transform: translate(103px, -150px);
+            }
+            15%{
+                transform: translate(110px, -125px);
+            }
+            16%{
+                transform: translate(117px, -100px);
+            }
+            17%{
+                transform: translate(124px, -75px);
+            }
+            18%{
+                transform: translate(131px, -50px);
+            }
+            19%{
+                transform: translate(138px, -25px);
+            }
+            20%{
+                transform: translate(150px, 0px);
+            }
+
+
+            21%{
+                transform: translate(157px, -20px);
+            }
+            22%{
+                transform: translate(164px, -40px);
+            }
+            23%{
+                transform: translate(171px, -60px);
+            }
+            24%{
+                transform: translate(178px, -80px);
+            }
+            25%{
+                transform: translate(185px, -100px);
+            }
+            26%{
+                transform: translate(192px, -120px);
+            }
+            27%{
+                transform: translate(199px, -140px);
+            }
+            28%{
+                transform: translate(206px, -160px);
+            }
+            29%{
+                transform: translate(213px, -180px);
+            }
+
+            30%{
+                transform: translate(225px, -200px);
+            }
+
+            31%{
+                transform: translate(232px, -180px);
+            }
+            32%{
+                transform: translate(239px, -160px);
+            }
+            33%{
+                transform: translate(246px, -140px);
+            }
+            34%{
+                transform: translate(253px, -120px);
+            }
+            35%{
+                transform: translate(260px, -100px);
+            }
+            36%{
+                transform: translate(267px, -80px);
+            }
+            37%{
+                transform: translate(274px, -60px);
+            }
+            38%{
+                transform: translate(281px, -40px);
+            }
+            39%{
+                transform: translate(289px, -20px);
+            }
+            40%{
+                transform: translate(300px, 0px);
+            }
+
+
+            41%{
+                transform: translate(307px, -15px);
+            }
+            42%{
+                transform: translate(314px, -30px);
+            }
+            43%{
+                transform: translate(321px, -45px);
+            }
+            44%{
+                transform: translate(328px, -60px);
+            }
+            45%{
+                transform: translate(335px, -75px);
+            }
+            46%{
+                transform: translate(342px, -90px);
+            }
+            47%{
+                transform: translate(349px, -105px);
+            }
+            48%{
+                transform: translate(356px, -120px);
+            }
+            49%{
+                transform: translate(363px, -135px);
+            }
+
+            50%{
+                transform: translate(375px, -150px);
+            }
+
+            /* 51%{ */
+                /* transform: translate(, -135px); */
+            /* } */
+            /* 52%{ */
+                /* transform: translate(, -120px); */
+            /* } */
+            /* 53%{ */
+                /* transform: translate(, -105px); */
+            /* } */
+            /* 54%{ */
+                /* transform: translate(, -90px); */
+            /* } */
+            /* 55%{ */
+                /* transform: translate(, -75px); */
+            /* } */
+            /* 56%{ */
+                /* transform: translate(, -60px); */
+            /* } */
+            /* 57%{ */
+                /* transform: translate(, -45px); */
+            /* } */
+            /* 58%{ */
+                /* transform: translate(, -30px); */
+            /* } */
+            /* 59%{ */
+                /* transform: translate(, -15px); */
+            /* } */
+            60%{
+                transform: translate(450px, 0px);
+            }
+
+/*  */
+            /* 61%{} */
+            /* 62%{} */
+            /* 63%{} */
+            /* 64%{} */
+            /* 65%{} */
+            /* 66%{} */
+            /* 67%{} */
+            /* 68%{} */
+            /* 69%{} */
+
+            70%{
+                transform: translate(525px, -100px);
+            }
+
+            71%{}
+            72%{}
+            73%{}
+            74%{}
+            75%{}
+            76%{}
+            77%{}
+            78%{}
+            79%{}
+            80%{
+                transform: translate(600px, 0px);
+            }
+
+
+            81%{}
+            82%{}
+            83%{}
+            84%{}
+            85%{}
+            86%{}
+            87%{}
+            88%{}
+            89%{}
+
+            90%{
+                transform: translate(675px, -50px);
+            }
+
+            91%{}
+            92%{}
+            93%{}
+            94%{}
+            95%{}
+            96%{}
+            97%{}
+            98%{}
+            99%{}
+            100%{
+                transform: translate(750px, 0px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+        </div>
+    </div>
+</body>
+</html>
