@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .box{
+            background-color: aqua;
+        }
+
+        .box1{
+            color: rgb(6, 6, 6);
+            padding: 10px;
+            border: 2px solid black;
+            margin: 25px;
+            height: 100px;            (abhi ye height keval content ki he h)
+            box-sizing: border-box;   (abb 100px height content + top/bottom padding + top/bottom border ki h, not include margin)
+        }
+
+        .box2{
+            color: rgb(255, 0, 0);
+            padding: 10px;
+            border: 2px solid rgb(0, 0, 0);
+            margin: 25px;
+            height: 100px;               
+            box-sizing: border-box; 
+        }
+
+        /* Margin Collapse:- for eg., abhi box1 mai margin 25px hai aur box2 mai bhi 25px he hai, to box1 ki bottom margin aur box2 ki top margin mila ke total gap 50px hona chahiye tha, but aisa nhi hua, total gap abhi bhi 25px he hai.... Ise he margin collapse kehete hai, beech ka gap maximum margin k barabr hota hai, agar box1 ki margin 35px hoti aur box2 ki 25px he reheti h, to beech ka gap 35px rahega.... */
+
+    </style>
+</head>
+<body>
+    <strong>box1</strong>
+    <div class="box box1">I am a Box</div>
+    <strong>box2</strong>
+    <div class="box box2">I am another Box</div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <strong>Margin Collapse:-</strong> for eg., abhi box1 mai margin 25px hai aur box2 mai bhi 25px he hai, to box1 ki bottom margin aur box2 ki top margin mila ke total gap 50px hona chahiye tha, but aisa nhi hua, total gap abhi bhi 25px he hai.... Ise he margin collapse kehete hai, beech ka gap maximum margin k barabr hota hai, agar box1 ki margin 35px hoti aur box2 ki 25px he reheti h, to beech ka gap 35px rahega....
+</body>
+</html>
