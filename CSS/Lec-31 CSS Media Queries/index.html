@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media queries</title>
+    <style>
+        body {
+            background-color: red;
+        }
+
+        @media screen and (orientation: portrait) {
+            body {
+                border: 5px solid purple;
+            }
+        }
+
+        /* jaise he screen ki orientation portrait hogi, waise he ek purple border appear hoga... */
+
+        @media only screen and (max-width: 500px) {
+            body {
+                background-color: blue;
+            }
+
+            .boxes {
+                flex-direction: column;
+            }
+        }
+
+        /* jaise he screen ki width 500px se kam go jaayegi..... waise he background color red -> Blue ho jaayega AUR saare boxes ek column mai arrange ho jaayenge.. */
+
+        .boxes {
+            display: flex;
+        }
+
+        .box {
+            width: 344px;
+            height: 344px;
+            background-color: steelblue;
+            padding: 3px;
+            margin: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        Hey! I am a Red Body Guysss!!
+    </div>
+
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>
