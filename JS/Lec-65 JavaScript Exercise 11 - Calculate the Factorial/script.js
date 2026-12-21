@@ -1,0 +1,1 @@
+// Write a programme to calculate factorial of a number number using REDUCE and using FOR LOOPS
