@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        ::selection{
+            background-color: aqua;
+        }
+        .box {
+            height: 50px;
+            width: 50px;
+            background-color: beige;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            /* transform: rotate(0.250turn);  */
+
+            /* transform: rotate(45deg); */
+            /* transform: rotateX(45deg); */
+            /* transform: rotateY(45deg); */
+            /* transform: rotateZ(45deg); */
+            
+            /* transform: scale(2) */
+            /* transform: scaleX(2) */
+            /* transform: scaleY(2) */
+            /* transform: scaleZ(2) */
+
+            /* transform: skew(05deg); */
+            /* transform: skewX(05deg); */
+            /* transform: skewY(05deg); */
+
+            /* transform: translate(100px); */
+            /* transform: translateY(100px); */
+
+            /* transform: translateY(100%) skewX(40deg) translateX(45%); */
+            /* transform: translateY(-100%) skewX(40deg) translateX(45%); */
+            /* transform: translateY(-100%) skewX(40deg) translateX(-45%); */
+
+            /* transform-origin: 32% 0%; */
+        }
+
+        .container{
+            width: 100vw;
+            height: 80vh;
+            border: 2px solid purple;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            Box
+        </div>
+    </div>
+</body>
+
+</html>
