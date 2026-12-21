@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Designing</title>
+    
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .nav {
+            border: 2px solid white;
+            height:90px;
+            background-color: white;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .bg {
+            border: 2px solid red;
+            min-height: 800px;
+            background-color: red;
+            margin-top: 150px;
+            display: flex;
+        }
+
+        .box1 {
+            border: 2px solid rgb(227, 122, 122);
+            height: 700px;
+            width: 600px;
+            margin: 50px
+        }
+
+        .box2 {
+            border: 2px solid rgb(227, 122, 122);
+            height: 700px;
+            width: 600px;
+            left: 450px;
+            margin: 50px;
+        }
+
+        .box {
+            background-color: rgb(227, 122, 122);
+        }
+
+        .box3 {
+            border: 2px solid rgb(223, 180, 180);
+            background-color: rgb(223, 180, 180);
+            margin: 30px;
+            height: 100px;
+            border-radius: 60px;
+            padding: 20px;
+            font-size: 50px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .foot {
+            border: 2px solid rgb(53, 53, 57);
+            height: 600px;
+            background-color: rgb(53, 53, 57);
+        }
+
+        .logo {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 2000;
+            opacity: 0.7;
+        }
+
+        .logo img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- logo -->
+    <div class="logo">
+        <img src="image.png" alt="logo">
+    </div>
+
+
+    <!-- navbar -->
+
+    <header>
+        <nav class="nav">
+            <div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- main body -->
+
+    <main>
+
+        <!-- background-1 -->
+
+        <div class="bg">
+            <!-- box-1 -->
+
+            <aside>
+                <div class="box1 box">
+
+                </div>
+            </aside>
+
+            <!-- box-2 -->
+
+            <article>
+                <div class="box2 box">
+
+                </div>
+            </article>
+        </div>
+
+        <!-- box-3 -->
+
+        <div class="box3">
+            Welcome To This Sigma Web Development Express
+        </div>
+
+    </main>
+
+    <!-- footer -->
+
+    <footer>
+        <div class="foot">
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>  
