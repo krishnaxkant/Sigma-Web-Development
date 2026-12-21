@@ -1,0 +1,109 @@
+# Lecture 52 - Figma Basics in One Video
+
+**Course:** Sigma Web Development - CodeWithHarry  
+**Topic:** Figma (UI/UX Design Tool)
+
+## About This Lecture
+
+Figma is a collaborative UI/UX design tool used to create website layouts, mobile app designs, prototypes, and design systems.
+
+It helps developers and designers visualize how an application will look before actually developing it using HTML, CSS, and JavaScript.
+
+## Topics Covered
+
+1. Introduction to Figma
+2. Understanding the Figma Interface
+3. Toolbar and Canvas
+4. Frames and Layers
+5. Move Tool and Frame Tool
+6. Rectangle, Ellipse, and Pen Tools
+7. Text Tool
+8. Figma Community and UI Toolkits
+9. Exporting Designs
+10. Managing Multiple Pages
+11. Components and Reusability
+12. Auto Layout
+13. Prototyping
+14. Figma Plugins
+
+## Important Concepts
+
+**1. Figma:** A collaborative tool for designing user interfaces and user experiences.
+
+**2. Frames:** Containers used to organize design elements and create different screen layouts.
+
+**3. Layers:** Used to manage and organize individual design elements.
+
+**4. Components:** Reusable design elements that maintain consistency across designs.
+
+**5. Auto Layout:** Automatically arranges and resizes elements according to defined spacing and alignment rules.
+
+**6. Prototyping:** Connects different screens and adds interactions to demonstrate application flow.
+
+**7. Figma Community:** A platform to explore and use shared design resources, templates, UI kits, and plugins.
+
+## Important Tools
+
+- Move Tool - Move and select elements.
+- Frame Tool - Create frames.
+- Rectangle Tool - Create rectangular shapes.
+- Ellipse Tool - Create circles and ellipses.
+- Text Tool - Add text.
+- Pen Tool - Create custom vector shapes.
+
+## Export Formats
+
+- PNG - Images and transparent graphics.
+- JPG - Compressed images.
+- SVG - Scalable vector graphics.
+- PDF - Document and design sharing.
+
+## Design vs Development
+
+- Figma - UI design and prototyping.
+- HTML - Website structure.
+- CSS - Website styling.
+- JavaScript - Website functionality.
+
+## Practical Applications
+
+Figma can be used to design:
+
+- Website Landing Pages
+- Login and Signup Pages
+- Mobile Applications
+- Dashboards
+- Navigation Bars
+- Buttons and UI Components
+- Complete Application Prototypes
+
+## Quick Revision
+
+- Figma is a UI/UX design tool.
+- Frames are used to create screen layouts.
+- Layers organize design elements.
+- Components provide reusability.
+- Auto Layout helps arrange elements automatically.
+- Prototyping creates interactive design flows.
+- Plugins extend Figma functionality.
+- Designs can be exported in PNG, JPG, SVG, and PDF formats.
+
+## Practical Assignment
+
+Create a simple MyMeet landing page in Figma containing:
+
+1. Navbar with logo and navigation links.
+2. Hero section with heading and description.
+3. Join Meeting button.
+4. Create Meeting button.
+5. Footer.
+
+Create both Desktop and Mobile frames.
+
+## Useful Resources
+
+Figma: https://www.figma.com/
+
+Figma Help Center: https://help.figma.com/
+
+**Main Learning:** Figma helps convert ideas into visual designs before implementing them using frontend technologies.
