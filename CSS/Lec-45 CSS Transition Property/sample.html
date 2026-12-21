@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition Practice</title>
+    <style>
+        .box{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            transition: 2s;
+            display: flex;
+            justify-content: center;
+            align-items: center;          
+            /* opacity: 1; */
+        }
+
+        .box:hover{
+            background-color: blue;
+            /* opacity: 0.1; */
+            transform: scale(1.5);
+            transform: translateX(100%) rotateY(90deg) skew(10deg);
+            transition-timing-function: In · Back;
+            /* transform: rotateY(60deg); */
+        }
+
+        .box1:hover{
+            background-color: blue;
+            /* opacity: 0.1; */
+            transform: scale(1.5);
+            transform: translateY(100%) rotateY(90deg) skew(10deg);
+            transition-timing-function: In · Back;
+            /* transform: rotateY(60deg); */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            Box
+        </div>
+        <br>
+        <div class="box1 box">
+            Box
+        </div>
+    </div>
+</body>
+</html>
