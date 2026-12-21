@@ -1,0 +1,35 @@
+
+/* Body ki basic styling */
+body {
+    background-color: #101820;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+/* Heading ki styling */
+h1 {
+    color: #00ff99;
+}
+
+/* Paragraph ki styling */
+p {
+    font-size: 18px;
+    color: #cccccc;
+}
+
+/* Button ki styling */
+button {
+    padding: 12px 25px;
+    background-color: #00ff99;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #00cc77;
+}
