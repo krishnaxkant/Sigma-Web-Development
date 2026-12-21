@@ -1,4 +1,3 @@
-# Sigma-Web-Development
 # 📚 Sigma Web Development Course – Notes & Learnings
 
 A comprehensive collection of notes, code snippets, practical examples, exercises, and learnings from the **Sigma Web Development Course by [CodeWithHarry](https://www.youtube.com/@CodeWithHarry)**.
