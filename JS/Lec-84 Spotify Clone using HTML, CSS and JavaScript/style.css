@@ -1,0 +1,757 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+button, input{
+    font-family: inherit;
+}
+
+.nav{
+    display: flex;
+    padding: 10px;
+    /* margin: 4px; */
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#search{
+    border: none;
+    font-size: 0.95rem;
+}
+
+.main{
+    display: flex;
+    margin: 0 8px 8px 8px;
+    height: 80vh;
+}
+
+.left{
+    /* border: 2px solid white; */
+    width: 23vw;
+    margin-right: 10px;
+    border-radius: 1rem;
+    background-color: rgb(17, 17, 17);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.middle{
+    /* border: 2px solid white; */
+    width: 56vw;
+    margin-right: 10px;
+    border-radius: 1rem;
+    background: linear-gradient(to bottom, #280202, #121212 55%);
+    overflow-y: scroll;
+    scrollbar-width: none;
+    overflow-x: hidden;
+}
+
+.right{
+    /* border: 2px solid white; */
+    width: 23vw;
+    border-radius: 1rem;
+    background-color: rgb(17, 17, 17);
+
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.right h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.right button{
+    border: none;
+    background-color: #1ed760;
+    padding: 8px 14px;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 700;
+    transition: transform ease 20ms;
+}
+
+.right button:hover{
+    transform: scale(1.05);
+}
+
+.bottom{
+    /* border: 2px solid black; */
+    margin: 10px 10px 0 10px;
+    height: 4.5vw;
+    border-radius: 0.5rem;
+
+    background-image: linear-gradient(to right, #A6339E, #509AF3);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    color: white;
+    cursor: pointer;
+}
+
+.bottom p:first-child{
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.bottom p:last-child{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.bottom button{
+    border: none;
+    padding: 10px;
+    width: 160px;
+    height: 50px;
+    border-radius: 100px;
+    /* font-weight: bolder; */
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: transform ease 70ms;    
+}
+.bottom button:hover{
+    transform: scale(1.07);
+}
+
+.lib{
+    display: flex;
+    /* border: 2px solid red; */
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px 40px 20px;
+    color: white;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    background: rgba(17, 17, 17, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+
+}
+
+.lib h3{
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.lib::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 20px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(17, 17, 17, 0.85),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+.add-svg{
+    background-color: rgb(35, 34, 34);
+    height: 2rem;
+    width: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.add-svg:hover{
+    background-color: rgb(48, 47, 47);
+}
+
+.lib-info{
+    /* border: 2px solid red; */
+    height: 18rem;
+}
+
+.footer-info{
+    /* border: 2px solid red; */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1.4rem;
+    color: rgb(163, 162, 162);
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    height: 24vh;
+}
+
+.footer-info h5{
+    color: white;
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.footer-info h5:hover{
+    text-decoration: underline;
+}
+
+.footer-info span{
+    cursor: pointer;
+    font-size: 0.6875rem;
+    font-weight: 400;
+}
+
+.footer-info span:hover{
+    color: white;
+}
+
+.lang{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border: 1.8px solid rgb(98, 97, 97);
+    padding: 5px;
+    border-radius: 50px;
+    width: 6rem;
+    cursor: pointer;
+    transition: transform ease 20ms;
+}
+
+.lang:hover{
+    transform: scale(1.03);
+    border: 1.8px solid white;
+}
+
+.lang h4{
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.lang img{
+    height: 1.2rem;
+}
+
+.infos{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 9px;
+}
+
+.infos div{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.lib-info{
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Scrollbar styling */
+.lib-info {
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+}
+
+/* Chrome, Edge, Safari */
+.lib-info::-webkit-scrollbar {
+    width: 6px;
+}
+
+/* Remove white background */
+.lib-info::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Hide scrollbar arrows */
+.lib-info::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+/* Hide scrollbar normally */
+.lib-info::-webkit-scrollbar-thumb {
+    background: transparent;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+/* Show scrollbar on hover */
+.lib-info:hover {
+    scrollbar-color: #777 transparent;
+}
+
+.lib-info:hover::-webkit-scrollbar-thumb {
+    background: #777;
+}
+
+/* Hover effect on scrollbar */
+.lib-info::-webkit-scrollbar-thumb:hover {
+    background: #aaa;
+}
+
+.info-1, .info-2{
+    background-color: rgb(41, 41, 41);
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 12px;
+}
+
+.info-1 h3, .info-2 h3{
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.info-1 p, .info-2 p{
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.lib-info button{
+    border: none;
+    background-color: white;
+    padding: 0.6rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 700;
+    transition: transform ease 70ms;
+}
+
+.lib-info button:hover{
+    transform: scale(1.03);
+}
+
+.subnav-1{
+    display: flex;
+}
+
+.subnav-2{
+    /* border: 2px solid red; */
+    width: 35rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* padding: 1rem; */
+}
+
+.login-signup{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.options{
+    display: flex;
+    align-items: center;
+    gap: 10px;   
+}
+
+.options span{
+    cursor: pointer;
+    color: #a2a2a2;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.options span:hover{
+    color: white;
+}
+
+.install{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #a2a2a2;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.install:hover{
+    color: white;
+}
+
+.create-acc{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #a2a2a2;
+}
+
+.create-acc span{
+    cursor: pointer;
+    color: #a2a2a2;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.create-acc span:hover{
+    color: white;
+}
+
+.create-acc button{
+    border: none;
+    background-color: white;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    /* width: 60px; */
+}
+
+.subnav-1{
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.home{
+    background-color: rgb(48, 48, 48);
+    height: 2.6rem;
+    width: 2.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.search-bar{
+    display: flex;
+    /* border: 2px solid red; */
+    height: 2.6rem;
+    /* width: 2.6rem; */
+    align-items: center;
+    justify-content: center;
+    /* background-color: #2f2f2f; */
+}
+
+.homenav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.search-bar input{
+    background-color: #2f2f2f;
+    width: 23rem;
+    height: 2.7rem;
+    color: white;
+    outline: none;
+    border: none;
+}
+
+.search-bar input::placeholder{
+    color: rgb(200, 200, 200);
+    font-weight: 500;
+}
+
+.search{
+    background-color: #2f2f2f;
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+    height: 1.7rem;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.browse{
+    background-color: #2f2f2f;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    height: 1.7rem;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.slider{
+    /* border: 2px solid red; */
+    margin: 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    /* border: 2px solid red; */
+    margin: 10px;
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+}
+
+.header:hover{
+    text-decoration: underline;
+}
+
+.songs{
+    /* border: 2px solid red; */
+    margin: 10px;
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    gap: 1rem;
+}
+
+.song img{
+    height: 10rem;
+    width: 9rem;
+    object-fit: fill;
+    border-radius: 5px;
+}
+
+.song{
+    /* border: 2px solid white; */
+    padding: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+}
+
+.song:hover{
+    background-color: rgb(41, 41, 41);
+}
+
+.song-name{
+    color: white;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.song-name:hover{
+    text-decoration: underline;
+}
+
+.creater-name{
+    color: grey;
+    margin-top: 5px;
+    font-size: small;
+}
+
+.creater-name:hover{
+    text-decoration: underline;
+}
+
+/* artists Lib */
+
+.artists{
+    /* border: 2px solid red; */
+    margin: 10px;
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    gap: 1rem;
+}
+
+.artist img{
+    height: 10rem;
+    width: 9rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.artist{
+    /* border: 2px solid white; */
+    padding: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+}
+
+.artist:hover{
+    background-color: rgb(41, 41, 41);
+}
+
+.artist-name{
+    color: white;
+    margin-top: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.artist-name:hover{
+    text-decoration: underline;
+}
+
+/* middle-footer */
+
+.footer{
+    border: 1px solid rgb(48, 47, 47);
+    margin: 5rem 0.8rem 1rem 0.8rem;
+    padding: 5rem 0;
+    border-left: none;
+    border-right: none;
+}
+
+.footer-links{
+    /* border: 2px solid white; */
+    display: flex;
+    /* margin: 5px; */
+    /* align-items: center; */
+    justify-content: space-around;
+    color: white;
+    gap: 1rem;
+    font-weight: bold;
+}
+
+.footer-infos{
+    /* border: 2px solid white; */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    gap: 1rem;
+}
+
+.footer-media{
+    /* border: 2px solid white; */
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.footer-media img{
+    height: 20px;
+}
+
+.footer-media div{
+    background-color: rgb(51, 51, 51);
+    display: flex;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform ease 10ms;
+}
+
+.footer-media div:hover{
+    background-color: rgb(95, 95, 95);
+    transform: scale(1.03);
+}
+
+.footer-infos div{
+    color: grey;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.footer-infos div:hover{
+    text-decoration: underline;
+    color: rgb(190, 189, 189);
+}
+
+.copyright{
+    color: white;
+    font-size: small;
+    color: grey;
+    /* border: 2px solid red; */
+    padding: 2rem 2rem 4rem 2rem;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.play-button img{
+    height: 1.7rem;
+    width: 1.7rem;
+    background-color: rgb(58, 187, 58);
+    border-radius: 50%;
+    padding: 0.6rem;
+    cursor: pointer;
+    
+}
+
+.play-button{
+    position: absolute;
+    bottom: 6.5rem;
+    left: 6.7rem;
+
+    opacity: 0;
+    transform: translateY(10px);
+
+    transition: all 0.3s ease;
+}
+
+.song:hover .play-button {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.artist:hover .play-button {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.artist:hover .play{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.play img{
+    height: 1.7rem;
+    width: 1.7rem;
+    background-color: rgb(58, 187, 58);
+    border-radius: 50%;
+    padding: 0.6rem;
+    cursor: pointer;
+    
+}
+
+.play{
+    position: absolute;
+    bottom: 4.7rem;
+    left: 7rem;
+
+    opacity: 0;
+    transform: translateY(10px);
+
+    transition: all 0.3s ease;
+}
+
+.play img:hover, .play-button img:hover{
+    background-color: rgb(56, 146, 56);
+}
