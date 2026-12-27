@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+</head>
+<body>
+    <script>
+        // let a = prompt("Enter your name")
+        // document.write("Welcome " + a)
+
+        // If we enter "Krishna Kant" in Enter Your Name, we get Welcome Krishna Kant, but when we reload that page, Welcome Krishna Kant get Flushed from their...to get rid of this, we use LocalStorage
+
+        
+        if(localStorage.getItem("name")){
+            a = localStorage.getItem("name")
+            document.write("Welcome "+a)
+        }else{
+            let a = prompt("Enter Your Name")
+            localStorage.setItem("name", a)
+            document.write("Welcome "+a)
+        }
+
+        // basically local starage mai hamari key: id pairs store hoti hai...
+        // according to above line of code, agar local storage mai koi "name" key ka item store hai, to use document.write kardo, nahi h to local storage mai "a" variable ko as a "name" key store karo, aur fir document.write kardo
+
+        // har account mai "name" key ki value local storage mai vahi save hogi jo user nai prompt mai di hogi
+        // agar mai prmpt mai bhi kuchh value nahi daalunga to local storage mai "name" key ki "id" null store ho jaayegi
+
+
+        // How to store object in local storage??
+        let b = {
+            name: "Krishna Kant",
+            Batch: "B.Tech-AI",
+            Enroll: 2624036001
+        }
+        JSON.stringify(b)
+        console.log(b)  //{name: 'Krishna Kant', Batch: 'B.Tech-AI', Enroll: 2624036001}; Stringify nhi hua
+        let c = JSON.stringify(b)
+        console.log(c)  //{"name":"Krishna Kant","Batch":"B.Tech-AI","Enroll":2624036001}; stringify ho gya
+        localStorage.setItem("obj", c)
+
+        // ab jo hamari object thi vo local storage mai "obj" naam ki key mai store ho chuki h
+
+        console.log(localStorage.getItem("obj"))    //{"name":"Krishna Kant","Batch":"B.Tech-AI","Enroll":2624036001}
+        console.log(JSON.parse(localStorage.getItem("obj")))    //{name: 'Krishna Kant', Batch: 'B.Tech-AI', Enroll: 2624036001}; dekho ye  object ki form mai returned hai
+
+    </script>
+</body>
+</html>
