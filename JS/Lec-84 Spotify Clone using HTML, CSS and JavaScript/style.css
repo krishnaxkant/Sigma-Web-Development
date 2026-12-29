@@ -637,10 +637,12 @@ button, input{
     border-radius: 8px;
     cursor: pointer;
     position: relative;
+    width: 10vw;
 }
 
 .song:hover{
     background-color: rgb(41, 41, 41);
+    
 }
 
 .song-name{
@@ -845,12 +847,6 @@ button, input{
 }
 
 
-
-/* =========================================================
-   RESPONSIVE LAYOUT
-   Desktop styles above are preserved; these rules adapt them
-   for laptops, tablets and mobile screens.
-   ========================================================= */
 
 /* Prevent flex/grid children from forcing horizontal overflow */
 .main,
@@ -1366,7 +1362,7 @@ button, input{
     }
 }
 
-/* Very small phones */
+
 @media (max-width: 380px) {
     .options span {
         font-size: 0.68rem;
@@ -1405,12 +1401,6 @@ button, input{
 }
 
 
-/* =========================================================
-   MUSIC PLAYER RESPONSIVE OVERLAP FIX
-   Keep song text inside its own column and prevent it from
-   overlapping the progress bar or player controls.
-   ========================================================= */
-
 @media (max-width: 600px) {
     .bottom {
         display: flex;
@@ -1427,7 +1417,7 @@ button, input{
         overflow: hidden;
     }
 
-    /* The text wrapper must be allowed to shrink inside song-info. */
+    
     .song-info > div {
         flex: 1;
         min-width: 0;
@@ -1490,10 +1480,6 @@ button, input{
 }
 
 
-/* =========================================================
-   DESKTOP: keep the page fixed to the viewport.
-   Content panels (middle / library) retain their own scrolling.
-   ========================================================= */
 @media (min-width: 901px) {
     html,
     body {
