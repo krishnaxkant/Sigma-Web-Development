@@ -1,0 +1,17 @@
+{
+  "name": "spotify",
+  "version": "1.0.0",
+  "description": "spotify clone",
+  "license": "ISC",
+  "author": "krishna kant",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "slugify": "^1.6.9"
+  }
+}
